@@ -1,0 +1,24 @@
+grade_book = {
+    "raghav" : 78,
+    "alice" : 86,
+    "john" : 72,
+    "jack" : 93,
+    "jacob" : 98,
+}
+total = 0
+for value in grade_book.values():
+    total += value
+avg = total/len(grade_book)
+print(f"The average of the scores is {avg}")
+print()
+highest_score = max(grade_book.values())
+print(f"The highest score is {highest_score}")
+print()
+lowest_score = min(grade_book.values())
+print(f"The lowest score is {lowest_score}")
+print()
+chosen_student = input("Please enter student name: ")
+if chosen_student in grade_book:
+    print(f"{chosen_student}'s score is {grade_book[chosen_student]}.")
+else:
+    print("Student not found")
